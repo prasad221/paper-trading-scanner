@@ -1,0 +1,11 @@
+.env
+config.json
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+node_modules/
+.venv*/
+*.csv
+*.json
+!config.example.json
